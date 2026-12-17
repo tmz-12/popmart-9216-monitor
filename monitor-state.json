@@ -112,8 +112,9 @@
     "pickup:Camarillo Premium | 740 Ventura Blvd, Camarillo, CA 93010": "sold_out",
     "pickup:Valley Plaza | 2701 Ming Ave, Bakersfield, CA 93304": "sold_out",
     "pickup:Desert Hills Premium | 48400 Seminole Dr, Cabazon, CA 92230": "sold_out",
-    "pickup:Fifth Avenue | 680 5th Avenue, New York, NY 10019": "sold_out"
+    "pickup:Fifth Avenue | 680 5th Avenue, New York, NY 10019": "sold_out",
+    "pickup:Annapolis | 2002 Annapolis Mall Road": "sold_out"
   },
   "notified": {},
-  "last_success_at": "2026-12-17T05:45:54.491Z"
+  "last_success_at": "2026-12-17T05:50:57.101Z"
 }
